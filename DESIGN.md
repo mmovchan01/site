@@ -6,7 +6,7 @@ An educational history-and-geography guide for curious readers, students, and te
 
 ## Visual direction
 
-**Coastal field atlas.** Think of a modern museum's map room: cool chalk paper, the dark ink of a maritime chart, restrained mineral red, and brass reserved for milestones. The chronology's route and dated entries are the signature; decoration should never compete with evidence or reading.
+**Coastal field atlas.** Think of a modern museum's map room: cool chalk paper, the dark ink of a maritime chart, restrained mineral red, and brass reserved for milestones. The homepage opens with an editorial introduction beside the source map; the chronology's route and dated entries carry the signature. Decoration should never compete with evidence or reading.
 
 Use the existing Crimea emblem and content as the subject-specific elements. Do not add generic dashboards, gradients, glass blur, decorative grids, or stacks of same-shaped cards. Prefer grouped lists, clear dividers, and cards only where a separate action or information unit needs its own surface.
 
