@@ -913,8 +913,8 @@ html[data-theme="dark"] .era-pill{background:rgba(255,255,255,.09)}
 .tl-item.open .tl-peek{display:none}
 .tl-chev{position:absolute;right:14px;bottom:14px;color:var(--muted);transition:transform .2s}
 .tl-item.open .tl-chev{transform:rotate(90deg);color:var(--blue)}
-.tl-body{padding:0 18px}
-.tl-item.open .tl-body{padding:16px 18px 18px;background:var(--frame-2);border:1px solid rgba(28,79,161,.38);border-top:0;border-radius:0 0 16px 16px}
+.tl-body{display:none;padding:0 18px}
+.tl-item.open .tl-body{display:block;padding:16px 18px 18px;background:var(--frame-2);border:1px solid rgba(28,79,161,.38);border-top:0;border-radius:0 0 16px 16px}
 .tl-body>p{margin:12px 0;font-size:14px;line-height:1.62;color:var(--ink-2)}
 .factlist{margin:12px 0;padding:0;list-style:none;display:grid;gap:7px}
 .factlist li{position:relative;padding-left:22px;font-size:13px;color:var(--ink-2);line-height:1.5}
@@ -1488,6 +1488,15 @@ html[data-theme="dark"] .src-item i{color:#d6e4ff;background:rgba(120,166,255,.1
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Keep the flag backdrop static and outside the scrollable app surface. */
+body{background:#eef2f6}
+.flag-bg{position:absolute;inset:0 0 auto;height:100vh}
+.flag-wave,.flag-watermark,.flag-vignette{display:none!important}
+
+/* An opaque app shell avoids repainting a blurred, full-window backdrop on scroll. */
+.app{background:var(--paper)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.appbar,.bottombar{background:var(--paper)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 </style>
 </head>
 <body>
