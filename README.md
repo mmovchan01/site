@@ -14,4 +14,9 @@
 
 ## Визуальный стиль
 
-Интерфейс развивается как «прибрежный исторический атлас»: прохладные цвета мела и моря, сдержанный красный акцент, выразительная хронологическая линия и минимум декоративных карточек. Для дальнейших визуальных доработок в `.agents/skills/frontend-design/` установлен skill `frontend-design` из [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design), версия `41bbe19d`; приложена лицензия Apache 2.0. Публикационный workflow переносит в артефакт только файлы сайта, не агентские заметки.
+Интерфейс развивается как «прибрежный исторический атлас»: прохладные цвета мела и моря, сдержанный красный акцент, выразительная хронологическая линия и минимум декоративных карточек. Для дальнейших визуальных доработок установлены два репозиторных skill:
+
+- `.agents/skills/frontend-design/` — [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design), версия `41bbe19d`.
+- `.agents/skills/impeccable/` — [pbakaus/impeccable](https://github.com/pbakaus/impeccable), версия `4.13.1`, с playbook'ами для critique, polish, responsive и anti-slop проверки.
+
+Оба источника распространяются под Apache 2.0; копии лицензий находятся рядом с skills. Токены и правила проекта описаны в `DESIGN.md`. Публикационный workflow переносит в артефакт только файлы сайта, не агентские материалы.
