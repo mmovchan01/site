@@ -1600,6 +1600,21 @@ html[data-theme="dark"] .chip.on{color:#102833;background:#90c3ca;border-color:#
 .tl-chev{grid-area:chevron;position:static;justify-self:center;align-self:center}
 .tl-item.open .tl-body{background:var(--paper-2);border-color:var(--line);border-left:3px solid var(--gold);border-radius:0 0 10px 10px}
 .geobox{border-radius:8px;background:rgba(27,90,114,.06);border-left-color:var(--blue)}
+.proud-card{
+  display:grid;grid-template-rows:auto auto 1fr;gap:5px;align-content:start;justify-items:start;
+  min-width:0;min-height:106px;padding:17px 14px 13px;border-radius:12px;
+  background:var(--paper);box-shadow:none;transition:background-color .14s,border-color .14s;
+}
+html[data-theme="dark"] .proud-card{background:var(--paper-2)}
+.proud-card::before{height:2px;background:var(--gold)}
+.proud-card .pc-year,.proud-card .pc-title,.proud-card .pc-note{
+  display:block;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;
+}
+.proud-card .pc-year{font-size:21px;line-height:1.05;color:var(--blue-deep)}
+.proud-card .pc-title{font-size:13px;line-height:1.3;font-weight:650;margin:0}
+.proud-card .pc-note{font-size:11px;line-height:1.4;margin:0}
+.proud-card .pc-star{right:10px;top:9px}
+.proud-card:hover{transform:translateY(-1px);background:var(--paper-2);box-shadow:none}
 .btn,.icon-btn,.chip-btn{box-shadow:none}
 @media(max-width:1024px){
   .app{margin:0;border:0;border-radius:0;box-shadow:none}
