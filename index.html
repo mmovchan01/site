@@ -1615,6 +1615,21 @@ html[data-theme="dark"] .proud-card{background:var(--paper-2)}
 .proud-card .pc-note{font-size:11px;line-height:1.4;margin:0}
 .proud-card .pc-star{right:10px;top:9px}
 .proud-card:hover{transform:translateY(-1px);background:var(--paper-2);box-shadow:none}
+.resume-card,.quick-item,.map-card,.pos,.qz-card,.qz-result{border-radius:12px;box-shadow:none}
+.resume-card:hover,.quick-item:hover,.era-card:hover{transform:none}
+.quote-card{
+  background:var(--paper-2);color:var(--ink);border:1px solid var(--line);
+  border-top:3px solid var(--blue);border-radius:14px;box-shadow:none;
+}
+.quote-card::after{display:none}
+.quote-card .kicker.light,.quote-card blockquote,.quote-card cite{color:var(--ink)}
+.quote-card cite{color:var(--muted)}
+.quote-card .link-btn.light{color:var(--blue)}
+.quick-grid{gap:0;border-block:1px solid var(--line)}
+.quick-item{min-width:0;border:0;border-radius:0;background:transparent;padding:16px 14px;transition:background-color .14s}
+.quick-item:hover{background:var(--paper-2);border:0}
+.quick-item .qi-ico{border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--blue)}
+.quick-item:nth-child(3n+2),.quick-item:nth-child(3n+3){border-left:1px solid var(--line)}
 .btn,.icon-btn,.chip-btn{box-shadow:none}
 @media(max-width:1024px){
   .app{margin:0;border:0;border-radius:0;box-shadow:none}
@@ -1622,6 +1637,10 @@ html[data-theme="dark"] .proud-card{background:var(--paper-2)}
 @media(max-width:760px){
   #views{padding:22px 16px calc(96px + env(safe-area-inset-bottom))}
   .era-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quick-item:nth-child(n){border-left:0}
+  .quick-item:nth-child(even){border-left:1px solid var(--line)}
+  .quick-item:nth-child(n+3){border-top:1px solid var(--line)}
   .tl-card{grid-template-columns:minmax(0,1fr) 18px;grid-template-areas:"meta chevron" "title chevron" "peek peek";gap:4px 10px;min-height:0;padding:13px 14px}
   .tl-meta{flex-direction:row;align-items:center;flex-wrap:wrap}
   .tl-title{font-size:18px}
@@ -1630,6 +1649,9 @@ html[data-theme="dark"] .proud-card{background:var(--paper-2)}
 }
 @media(max-width:420px){
   .era-overview{grid-template-columns:1fr 1fr}
+  .quick-grid{grid-template-columns:1fr}
+  .quick-item:nth-child(n){border-left:0}
+  .quick-item:nth-child(n+2){border-top:1px solid var(--line)}
   .era-card{padding:12px 10px 12px 16px}
   .era-card .ec-top{align-items:flex-start;flex-direction:column;gap:1px}
   .era-card p{font-size:11px}
