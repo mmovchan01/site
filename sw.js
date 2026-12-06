@@ -1,13 +1,12 @@
 /* Lightweight cache for the static GitHub Pages app. */
-const CACHE_NAME = 'crimea-path-v3';
+const CACHE_NAME = 'crimea-path-v2';
 const APP_ROOT = self.registration.scope;
 const EMBLEM_URL = new URL('assets/coat.svg', APP_ROOT).href;
-const MAP_URL = new URL('assets/crimea-map.png', APP_ROOT).href;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll([APP_ROOT, EMBLEM_URL, MAP_URL]))
+      .then((cache) => cache.addAll([APP_ROOT, EMBLEM_URL]))
       .then(() => self.skipWaiting())
   );
 });
@@ -37,7 +36,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (request.url === EMBLEM_URL || request.url === MAP_URL) {
+  if (request.url === EMBLEM_URL) {
     event.respondWith(
       caches.match(request).then(async (cached) => {
         if (cached) return cached;
