@@ -1,5 +1,5 @@
 /* Lightweight cache for the static GitHub Pages app. */
-const CACHE_NAME = 'crimea-path-v1';
+const CACHE_NAME = 'crimea-path-v2';
 const APP_ROOT = self.registration.scope;
 const EMBLEM_URL = new URL('assets/coat.svg', APP_ROOT).href;
 
@@ -25,7 +25,7 @@ self.addEventListener('fetch', (event) => {
 
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request).then(async (response) => {
+      fetch(request, { cache: 'no-store' }).then(async (response) => {
         if (response.ok) {
           const cache = await caches.open(CACHE_NAME);
           await cache.put(APP_ROOT, response.clone());

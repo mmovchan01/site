@@ -5130,7 +5130,7 @@ window.PK_DATA = {
   /* ---------- лёгкий офлайн-кэш для повторных посещений ---------- */
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js").catch(function () {
+      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(function () {
         /* GitHub Pages без service worker: приложение продолжает работать штатно. */
       });
     }, { once: true });
